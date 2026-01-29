@@ -1,0 +1,39 @@
+[0.623s] Invoking command in '/home/dylanwh2006/ardu_ws/src/my_drone_controller': PYTHONPATH=/home/dylanwh2006/ardu_ws/src/build/my_drone_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dylanwh2006/ardu_ws/src/install/my_drone_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/my_drone_controller build --build-base /home/dylanwh2006/ardu_ws/src/build/my_drone_controller/build install --record /home/dylanwh2006/ardu_ws/src/build/my_drone_controller/install.log --single-version-externally-managed install_data
+[0.781s] running egg_info
+[0.782s] creating ../build/my_drone_controller/my_drone_controller.egg-info
+[0.782s] writing ../build/my_drone_controller/my_drone_controller.egg-info/PKG-INFO
+[0.782s] writing dependency_links to ../build/my_drone_controller/my_drone_controller.egg-info/dependency_links.txt
+[0.782s] writing entry points to ../build/my_drone_controller/my_drone_controller.egg-info/entry_points.txt
+[0.782s] writing requirements to ../build/my_drone_controller/my_drone_controller.egg-info/requires.txt
+[0.782s] writing top-level names to ../build/my_drone_controller/my_drone_controller.egg-info/top_level.txt
+[0.782s] writing manifest file '../build/my_drone_controller/my_drone_controller.egg-info/SOURCES.txt'
+[0.783s] reading manifest file '../build/my_drone_controller/my_drone_controller.egg-info/SOURCES.txt'
+[0.784s] writing manifest file '../build/my_drone_controller/my_drone_controller.egg-info/SOURCES.txt'
+[0.785s] running build
+[0.785s] running build_py
+[0.786s] creating /home/dylanwh2006/ardu_ws/src/build/my_drone_controller/build
+[0.786s] creating /home/dylanwh2006/ardu_ws/src/build/my_drone_controller/build/lib
+[0.786s] creating /home/dylanwh2006/ardu_ws/src/build/my_drone_controller/build/lib/my_drone_controller
+[0.786s] copying my_drone_controller/__init__.py -> /home/dylanwh2006/ardu_ws/src/build/my_drone_controller/build/lib/my_drone_controller
+[0.786s] copying my_drone_controller/my_drone_node.py -> /home/dylanwh2006/ardu_ws/src/build/my_drone_controller/build/lib/my_drone_controller
+[0.786s] running install
+[0.786s] running install_lib
+[0.786s] creating /home/dylanwh2006/ardu_ws/src/install/my_drone_controller/lib/python3.10/site-packages/my_drone_controller
+[0.787s] copying /home/dylanwh2006/ardu_ws/src/build/my_drone_controller/build/lib/my_drone_controller/__init__.py -> /home/dylanwh2006/ardu_ws/src/install/my_drone_controller/lib/python3.10/site-packages/my_drone_controller
+[0.787s] copying /home/dylanwh2006/ardu_ws/src/build/my_drone_controller/build/lib/my_drone_controller/my_drone_node.py -> /home/dylanwh2006/ardu_ws/src/install/my_drone_controller/lib/python3.10/site-packages/my_drone_controller
+[0.787s] byte-compiling /home/dylanwh2006/ardu_ws/src/install/my_drone_controller/lib/python3.10/site-packages/my_drone_controller/__init__.py to __init__.cpython-310.pyc
+[0.787s] byte-compiling /home/dylanwh2006/ardu_ws/src/install/my_drone_controller/lib/python3.10/site-packages/my_drone_controller/my_drone_node.py to my_drone_node.cpython-310.pyc
+[0.787s] running install_data
+[0.788s] creating /home/dylanwh2006/ardu_ws/src/install/my_drone_controller/share/ament_index
+[0.788s] creating /home/dylanwh2006/ardu_ws/src/install/my_drone_controller/share/ament_index/resource_index
+[0.788s] creating /home/dylanwh2006/ardu_ws/src/install/my_drone_controller/share/ament_index/resource_index/packages
+[0.788s] copying resource/my_drone_controller -> /home/dylanwh2006/ardu_ws/src/install/my_drone_controller/share/ament_index/resource_index/packages
+[0.788s] copying package.xml -> /home/dylanwh2006/ardu_ws/src/install/my_drone_controller/share/my_drone_controller
+[0.788s] creating /home/dylanwh2006/ardu_ws/src/install/my_drone_controller/share/my_drone_controller/launch
+[0.788s] copying launch/sitl_with_controller.launch.py -> /home/dylanwh2006/ardu_ws/src/install/my_drone_controller/share/my_drone_controller/launch
+[0.788s] running install_egg_info
+[0.789s] Copying ../build/my_drone_controller/my_drone_controller.egg-info to /home/dylanwh2006/ardu_ws/src/install/my_drone_controller/lib/python3.10/site-packages/my_drone_controller-0.0.0-py3.10.egg-info
+[0.790s] running install_scripts
+[0.802s] Installing my_test_node script to /home/dylanwh2006/ardu_ws/src/install/my_drone_controller/lib/my_drone_controller
+[0.802s] writing list of installed files to '/home/dylanwh2006/ardu_ws/src/build/my_drone_controller/install.log'
+[0.818s] Invoked command in '/home/dylanwh2006/ardu_ws/src/my_drone_controller' returned '0': PYTHONPATH=/home/dylanwh2006/ardu_ws/src/build/my_drone_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dylanwh2006/ardu_ws/src/install/my_drone_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/my_drone_controller build --build-base /home/dylanwh2006/ardu_ws/src/build/my_drone_controller/build install --record /home/dylanwh2006/ardu_ws/src/build/my_drone_controller/install.log --single-version-externally-managed install_data
